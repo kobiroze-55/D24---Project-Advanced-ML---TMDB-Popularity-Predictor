@@ -6,7 +6,7 @@ This data science project investigates which TV show characteristics are associa
 
 ## 1. Download the dataset
 
-Download the [Full TMDB TV Shows 2023 dataset from Kaggle](https://www.kaggle.com/datasets/asaniczka/full-tmdb-tv-shows-2023-150k-shows).
+Download the [Full TMDB TV Shows 2023 dataset from Kaggle](https://www.kaggle.com/datasets/asaniczka/full-tmdb-tv-shows-dataset-2023-150k-shows).
 
 Extract the CSV file and rename it exactly to:
 
